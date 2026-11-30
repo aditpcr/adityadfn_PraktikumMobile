@@ -9,6 +9,7 @@ import androidx.fragment.app.Fragment
 import com.example.adityadfn_tib.Home.HomeFragment
 import com.example.adityadfn_tib.Message.MessageFragment
 import com.example.adityadfn_tib.More.MoreFragment
+import com.example.adityadfn_tib.buku.BukuFragment
 import com.example.adityadfn_tib.databinding.ActivityBaseBinding
 import com.example.adityadfn_tib.note.NoteFragment
 
@@ -44,6 +45,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.note -> {
                     replaceFragment(NoteFragment())
+                    true
+                }
+                R.id.buku -> {
+                    replaceFragment(BukuFragment())
                     true
                 }
                 else -> false
